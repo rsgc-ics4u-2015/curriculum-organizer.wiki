@@ -22,7 +22,7 @@ This is a small system designed to permit teachers to connect questions they hav
 * Teachers can add strand(s) to a course.
 * Teachers can add overall expectations to a strand.
 * Teachers can add minor expectations to an overall expectation.
-* Teachers can add questions to the system, consisting of a URL that points to the actual question (which will often reside in a Google Docs document), and a question type (formative or summative).
+* Teachers can add questions to the system, consisting of a URL that points to the actual question (which will often reside in a Google Docs document), a question type (formative or summative), and an evaluation category (e.g.: Knowledge, Inquiry, etc.).
 * Teachers can optionally connect a source or citation to a question.
 * Teachers can optionally tag a question with a minor curriculum expectation (when formative) or overall expectation (when summative).
 * Teachers can view an overall list of questions added to the system.
@@ -31,6 +31,7 @@ This is a small system designed to permit teachers to connect questions they hav
     * Citation/source
     * Question Type
     * Expectation
+    * Evaluation Category
 * Teachers can see a "details page" for each question, showing the question itself, who authored or edited it, any applicable citations, and any tagged curriculum expectations.
 * Teachers can view a list of curriculum for the course, and optionally see what questions have been connected to what expectations.
 * Teachers can view a "heat map" of expectations (darker colour means more questions for that question).
