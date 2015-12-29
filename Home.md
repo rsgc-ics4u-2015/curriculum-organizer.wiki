@@ -25,7 +25,7 @@ This is a small system designed to permit teachers to connect questions they hav
 * Teachers can add questions to the system, consisting of a URL that points to the actual question (which will often reside in a Google Docs document), and a question type (formative or summative).
 * Teachers can optionally connect a source or citation to a question.
 * Teachers can optionally tag a question with a minor curriculum expectation (when formative) or overall expectation (when summative).
-* Teachers can view a overall list of questions added to the system.
+* Teachers can view an overall list of questions added to the system.
 * Teachers can filter the overall list of questions by any combination of:
     * Author/editor
     * Citation/source
